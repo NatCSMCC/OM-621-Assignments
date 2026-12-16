@@ -10,10 +10,14 @@ this assignment was a writing prompt. Even if the project revolves around techni
 ## Assignment 2: 
 In this assignment, I used ... to make visualizations that... Each question ultimately had the goal of answering...Number 4 I didn’t finish. This is ok! It’s a work in progress. You can go back and keep brainstorming problems you weren’t able to solve in the past. What is important is that you keep learning and growing from your mistakes! I’m still working on this and when I can, I will update this problem! Deadlines are important to keep in mind but if a deadline is missed, we can still learn from what we missed and that will make us better analysts and critical thinkers. The overall goal of number when i complete it will be to....
 
+----
+Due to time constraints, Question 4 was not completed as part of the original analysis. The primary focus of the project remained the delay distribution analysis and transportation cost forecasting components developed in Questions 3 and 5. Future work could extend the analysis by examining delay distributions across transportation modes and identifying potential differences between transportation methods
+----
+
 ## Assignment 3:
 This was a PowerBI focused task. PowerBI, like python, can be used to demonstrate data analysis through visuals. PowerBI is a drag and drop format versus exclusibely writing code. Both have their uses and it is important to be able to use both depending on your goal. For what I analyzed and created in this task, PowerBI was necessary. 
 
-
+-----------
 Executive Summary
 
 The project began by defining the transportation cost estimation problem and identifying stakeholder needs.
@@ -64,4 +68,6 @@ Key Findings
 
 conclusion
 
+----
 This project demonstrated how transportation and invoice data can be analyzed to understand delay patterns and support transportation cost forecasting. Through Python and Power BI, historical transportation records were transformed into visualizations and dashboards that provide greater visibility into transportation spending.
+----
