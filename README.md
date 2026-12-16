@@ -12,3 +12,56 @@ In this assignment, I used ... to make visualizations that... Each question ulti
 
 ## Assignment 3:
 This was a PowerBI focused task. PowerBI, like python, can be used to demonstrate data analysis through visuals. PowerBI is a drag and drop format versus exclusibely writing code. Both have their uses and it is important to be able to use both depending on your goal. For what I analyzed and created in this task, PowerBI was necessary. 
+
+
+Executive Summary
+
+The project began by defining the transportation cost estimation problem and identifying stakeholder needs.
+
+After establishing the business context, transportation shipment and invoice data were analyzed using Python to explore transportation activity, quantify invoice delays, and investigate forecasting patterns.
+
+The final phase of the project transformed these findings into an interactive Power BI dashboard that allows stakeholders to explore transportation costs, delays, and forecasts.
+
+Business Problem
+
+Step 1: Project Planning and Storytelling
+(Assignment 1)
+
+Assignment 1
+Who
+What
+How
+Data needs
+3-minute story
+Storyboard
+
+Step 2: Exploratory Data Analysis
+(Assignment 2)
+
+Step 3: Delay Analysis
+
+Step 4: Transportation Cost Forecasting
+
+transportation data
+site analysis
+mode analysis
+delay calculation
+histograms
+density plots
+forecasting analysis
+
+Step 5: Dashboard Development
+(Assignment 3)
+
+Power BI
+ETL
+data model
+dashboard
+forecast page
+delay page
+
+Key Findings
+
+conclusion
+
+This project demonstrated how transportation and invoice data can be analyzed to understand delay patterns and support transportation cost forecasting. Through Python and Power BI, historical transportation records were transformed into visualizations and dashboards that provide greater visibility into transportation spending.
