@@ -36,7 +36,7 @@ Forecast future transportation expenses to support budgeting decisions.
 
 # Part 1: Business Storytelling and Storyboarding 
 
-## Link to my full document: [OM-621-Assignments]([(https://github.com/NatCSMCC/OM-621-Assignments/tree/main/docs])
+## Link to my full document: [OM-621-Assignments]([https://github.com/NatCSMCC/OM-621-Assignments/tree/main/docs])
 
 ## Step 1: Identify the Business Problem and Audience
 
