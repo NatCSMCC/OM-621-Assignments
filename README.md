@@ -154,7 +154,7 @@ Small multiples were used to show the regional comparisons in separate panels.
 - US77 had the highest amount of transportation tasks
 - Breaking the transportation activity down by region gave more context
 - Small multiples to make comparison easier to understand
-- 
+  
 ### Transportation Tasks by Mode
 
 The dataset was examined to see which transportation methods were used most frequently. The original bar chart was difficult to read because of the long transportation mode labels. I created a horizontal bar chat using coord_flip() to make it easier to read.
@@ -165,7 +165,7 @@ The dataset was examined to see which transportation methods were used most freq
 
 - Less than Truck Load (less_truck_load) had the highest count
 - Changing the chart orientation made the transportation mode labels easier to understand
-- 
+  
 ### Why it Matters
 
 Understanding transportation activity provides context for the later cost and delay analyses. It can help identify which locations and transportation modes have more transportation tasks. However, the number of transportation tasks does not necessarily indicate total transportation spending because shipment costs may be different.
@@ -205,7 +205,7 @@ I created Histograms and density plots to find the invoice delay distributions a
   
 ### Note
 
-The final refinements for the delay distribution visualizations and analysis of invoice delays across transportation modes were not completed.I will update them in the future and hopefully this will give more context.
+The final refinements for the delay distribution visualizations and analysis of invoice delays across transportation modes were not completed. I will update them in the future and hopefully this will give more context.
 
 ### Why it Matters
 
@@ -246,7 +246,7 @@ The quarterly analysis was also separated by transportation mode. Small multiple
 
 Historical transportation spending can give information that is useful for future forecasting.This part focused on examining historical patterns instead of generating future predictions, which will be discussed in Part 3 with Power BI.
 
-### Part 3: Developing the Power BI Dashboard
+# Part 3: Developing the Power BI Dashboard
 
 The final part focused on developing an interactive Transportation Cost Estimation and Forecasting dashboard using Microsoft Power BI. This part used a transportation dataset that added division_data.csv and site_data.csv, rather than just the tr_data_22_24.csv used in Part 2, and these were provided to support the dashboard. The goal was to make transportation cost and invoice delay information easier for stakeholders to compare and interact with.
 
@@ -259,9 +259,9 @@ Before creating the dashboard, the datasets needed to be extracted, loaded, and 
 ### Data Preparation
 
 Three datasets were imported:
-Transportation transaction data (tr_data_22_24.csv)
-Manufacturing site data (site_data.csv)
-Division data (division_data.csv)
+-Transportation transaction data (tr_data_22_24.csv)
+-Manufacturing site data (site_data.csv)
+-Division data (division_data.csv)
 
 Power Query was used to prepare the datasets for analysis. Transportation mode descriptions were changed from the abbreviated values containing underscores into more readable labels.This made the categories easier to understand in charts and legends.
 
@@ -296,7 +296,7 @@ The page includes:
 - Average invoice delays by manufacturing city
 - A clustered bar chart comparing transportation costs by mode and region
 - A year slicer
-- 
+
 <img src="./img/Overview.png" alt="" width="500">
 
 ### Why These Visualizations Were Used
