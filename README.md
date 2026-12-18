@@ -1,7 +1,7 @@
 
 # OM 621: Transportation Cost Estimation and Forecasting
 
-## Link to my repository: [OM621-Assignments](https://github.com/NatCSMCC/OM621-Assignments)
+## Link to my repository: [OM-621-Assignments](https://github.com/NatCSMCC/OM-621-Assignments)
 
 
 ## Executive Summary:
@@ -36,7 +36,7 @@ Forecast future transportation expenses to support budgeting decisions.
 
 # Part 1: Business Storytelling and Storyboarding 
 
-## Link to my full document: [OM621-Assignments](https://github.com/NatCSMCC/OM621-Assignments/docs)
+## Link to my full document: [OM-621-Assignments](https://github.com/NatCSMCC/OM-621-Assignments/docs)
 
 ## Step 1: Identify the Business Problem and Audience
 
@@ -105,9 +105,9 @@ After defining the business problem, this next part involved examining the trans
 
 The first step was to examine the dataset and determine whether or not it contains the information I identified during the planning stage. The dataset holds transportation data from 2022 to 2024. 
 <img src="./img/picofdata.png" alt="" width="500">
-Link to the dataset: [OM621-Assignments](https://github.com/NatCSMCC/OM621-Assignments/data)
+Link to the dataset: [OM-621-Assignments](https://github.com/NatCSMCC/OM-621-Assignments/data)
 
-Link to the notebook: [OM621-Assignments](https://github.com/NatCSMCC/OM621-Assignments/notebooks)
+Link to the notebook: [OM-621-Assignments](https://github.com/NatCSMCC/OM-621-Assignments/notebooks)
 
 The data includes the following key features:
 
