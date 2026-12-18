@@ -3,7 +3,6 @@
 
 ## Link to my repository: [OM-621-Assignments](https://github.com/NatCSMCC/OM-621-Assignments)
 
-
 ## Executive Summary:
 
 This project focuses on estimating transportation cost and forecasting. A big challenge companies must contend with is transportation invoices arriving late after shipments have already gone out. These delays make budgeting difficult because transportation expenses may have been incurred before exact cost is known. The project was developed around the hypothetical scenario in which I was a consultant for SEKO Logistics, a global logistics company, with a San Diego location. The goal was to see how historical transportation data could help with visibility into transportation costs and support future budgeting decisions.
@@ -21,6 +20,7 @@ Overall, this project seeks to show how historical data analysis and visualizati
 Manufacturing companies rely on third-party transportation providers to move products and materials from facilities to customers. Transportation modes may include trucks, air freight, ocean freight, and parcels. One challenge these companies face is the delay between when shipments happen and when their invoices are available. The companies know the costs eventually, but they might get that information after the budgets need to be prepared. This is an issue for companies that have multiple manufacturing sites and divisions because transportation costs have to be monitored and distributed across different parts. 
 
 __Project Goal:__
+
 Analyze historical transportation and invoice data to:
 - Understand transportation activity across manufacturing sites, regions, and modes.
 - Measure the time between shipment and invoice dates.
@@ -57,18 +57,18 @@ The 3-Minute story was created to help communicate the transportation cost probl
 
 ### __3-Minute Story__
 
-As a supply chain consultant, my goal is to help SEKO Logistics improve its ability to estimate transportation costs when there are delayed shipment invoices.
-Transportation activities may happen weeks to months before the company gets the invoices. The exact costs will eventually be received, but the delay causes difficulties when preparing budgets and monitoring transportation spending.
-For companies managing transportation activities across multiple manufacturing sites and divisions, not having the cost information at the right time hinders financial planning. To address this, I would analyze historical transportation data, shipment dates, invoice arrival times, and transportation costs to find patterns that help with cost estimation.
-The patterns can be used to develop estimates for transportation expenses before the actual invoices arrive. Then they could be compared with the actual invoice amounts to evaluate estimate accuracy and find opportunities for improvement.
-A better estimation and forecasting system could help with greater visibility into transportation spending and help the company anticipate expenses rather than waiting for the invoices.
-In doing this, SEKO Logistics could strengthen its financial planning and make better decisions about its logistics operations. 
+As a supply chain consultant, my goal is to help SEKO Logistics improve its ability to estimate transportation costs when there are delayed shipment invoices. Transportation activities may happen weeks to months before the company gets the invoices. The exact costs will eventually be received, but the delay causes difficulties when preparing budgets and monitoring transportation spending. For companies managing transportation activities across multiple manufacturing sites and divisions, not having the cost information at the right time hinders financial planning. To address this, I would analyze historical transportation data, shipment dates, invoice arrival times, and transportation costs to find patterns that help with cost estimation. The patterns can be used to develop estimates for transportation expenses before the actual invoices arrive. Then they could be compared with the actual invoice amounts to evaluate estimate accuracy and find opportunities for improvement. A better estimation and forecasting system could help with greater visibility into transportation spending and help the company anticipate expenses rather than waiting for the invoices. In doing this, SEKO Logistics could strengthen its financial planning and make better decisions about its logistics operations. 
 
  ### __Outcome__
+ 
 The 3-Minute Story established the main goal of the project:
+
 __Using historical transportation data to help improve cost visibility and budgeting when invoices are delayed__
+
 Which guides the data analysis and dashboard development.
+
 ## Step 3: Creating the Storyboard
+
 This storyboard was created to organize the proposed analysis visually. It starts with the transportation budgeting problem and then progresses through historical data analysis, comparison of transportation cost, forecasting, and potential solutions.The storyboard outlines the importance of comparing estimated expenses with actual invoice amounts to evaluate the accuracy of the forecasting system. 
 
 <img src="./img/storyboarding.png" alt="" width="500">
@@ -141,9 +141,9 @@ The first analysis counted how many transportation records were associated with 
 
 The three regions were:
 
-__AMER:__ North, Central, and South America 
-__APAC:__ Asia Pacific region
-__EMEA:__ Europe, the Middle East, and Africa
+- __AMER:__ North, Central, and South America 
+- __APAC:__ Asia Pacific region
+- __EMEA:__ Europe, the Middle East, and Africa
 
 Small multiples were used to show the regional comparisons in separate panels.
 
@@ -259,9 +259,9 @@ Before creating the dashboard, the datasets needed to be extracted, loaded, and 
 ### Data Preparation
 
 Three datasets were imported:
--Transportation transaction data (tr_data_22_24.csv)
--Manufacturing site data (site_data.csv)
--Division data (division_data.csv)
+- Transportation transaction data (tr_data_22_24.csv)
+- Manufacturing site data (site_data.csv)
+- Division data (division_data.csv)
 
 Power Query was used to prepare the datasets for analysis. Transportation mode descriptions were changed from the abbreviated values containing underscores into more readable labels.This made the categories easier to understand in charts and legends.
 
@@ -316,10 +316,10 @@ The Delay Analysis page focuses on understanding invoice timing across different
 ### Visualizations
 
 The page includes:
--Average delay by transportation mode
--Standard deviation error bars
--Histograms showing delay distributions
--Slicers for manufacturing city, division, and year
+- Average delay by transportation mode
+- Standard deviation error bars
+- Histograms showing delay distributions
+- Slicers for manufacturing city, division, and year
 
 <img src="./img/delay.png" alt="" width="500">
 
@@ -340,11 +340,11 @@ I created the Forecasting by Mode page to estimate future transportation expense
 ### Visualizations
 
 The page includes:
--Historical monthly transportation costs
--A 12 month transportation cost forecast
--A 12 month seasonality setting
--A 95% confidence interval
--Slicers for manufacturing city, division, and transportation mode
+- Historical monthly transportation costs
+- A 12 month transportation cost forecast
+- A 12 month seasonality setting
+- A 95% confidence interval
+- Slicers for manufacturing city, division, and transportation mode
 
 <img src="./img/forecasting.png" alt="" width="500">
 
@@ -365,11 +365,11 @@ The final dashboard page was created to give additional background information a
 ### Contents
 
 The page includes:
--An overview of the Transportation Cost Estimation and Forecasting project
--Information about the datasets and sources.
--Definitions of transportation terms and abbreviations.
--Contact information.
--Information buttons were included on the analytical pages to make it easier to navigate back and forth between the pages and the definitions.
+- An overview of the Transportation Cost Estimation and Forecasting project
+- Information about the datasets and sources.
+- Definitions of transportation terms and abbreviations.
+- Contact information.
+- Information buttons were included on the analytical pages to make it easier to navigate back and forth between the pages and the definitions.
 
 ### Outcome
 
@@ -381,23 +381,23 @@ The Transportation Cost Estimation and Forecasting project went from defining a 
 
 ### Findings
 
--Transportation activity varied by manufacturing site with US77 having the highest transportation count in the Python dataset
--Less Than Truck Load was the most frequently recorded transportation mode, as was identified through the transportation activity analysis
--Invoice delays could be calculated using shipping and invoice dates, which allowed invoice timing to be explored across regions and manufacturing sites
--Visual refinements improved readability. For example, small multiples reduced overlapping information and horizontal bar charts made transportation mode labels easier to read
--Quarterly aggregation made historical transportation spending easier to examine. This provided a clearer view of spending patterns rather than just showing individual shipment records
+- Transportation activity varied by manufacturing site with US77 having the highest transportation count in the Python dataset
+- Less Than Truck Load was the most frequently recorded transportation mode, as was identified through the transportation activity analysis
+- Invoice delays could be calculated using shipping and invoice dates, which allowed invoice timing to be explored across regions and manufacturing sites
+- Visual refinements improved readability. For example, small multiples reduced overlapping information and horizontal bar charts made transportation mode labels easier to read
+- Quarterly aggregation made historical transportation spending easier to examine. This provided a clearer view of spending patterns rather than just showing individual shipment records
 
 ### Project Accomplishments
 
--Developed a business storyboard
--Identified transportation data requirements
--Used Python to analyze transportation activity across sites, regions, and modes
--Created an invoice delay variable
--Developed histograms, density plots, and time-series visualizations
--Aggregated invoice amounts into quarterly totals
--Built a Power BI data model connecting transportation transactions with manufacturing site and division data
--Built an interactive dashboard for transportation to analyze cost and delay
--Used a 12 month transportation cost forecast
+- Developed a business storyboard
+- Identified transportation data requirements
+- Used Python to analyze transportation activity across sites, regions, and modes
+- Created an invoice delay variable
+- Developed histograms, density plots, and time-series visualizations
+- Aggregated invoice amounts into quarterly totals
+- Built a Power BI data model connecting transportation transactions with manufacturing site and division data
+- Built an interactive dashboard for transportation to analyze cost and delay
+- Used a 12 month transportation cost forecast
 
 ## Conclusion
 
@@ -407,22 +407,22 @@ This project showed how business understanding, exploratory data analysis, and i
 
 ## Python Notebook
 
-1.Download or clone the repository
-2.Open the notebook in VS Code or Jupyter Notebook
-3.Make sure the necessary Python packages are installed
-4.Run all
+1. Download or clone the repository
+2. Open the notebook in VS Code or Jupyter Notebook
+3. Make sure the necessary Python packages are installed
+4. Run all
 
 The project uses:
--pandas
--NumPy
--Plotnine
--Jupyter Notebook
+- pandas
+- NumPy
+- Plotnine
+- Jupyter Notebook
 
 ## Power BI Dashboard
 
 Open the Power BI file in the Power BI Desktop app to view the interactive dashboard 
 
 # References
--The project used OM 621 datasets and course materials. 
--The python analysis drew from the pandas.Grouper documentation website [pandas.Grouper documentation](https://pandas.pydata.org/docs/reference/api/pandas.Grouper.html)
--I also referenced the SEKO “About” page for the storyboarding part: [SEKO About page](https://www.sekologistics.com/en/about/)
+- The project used OM 621 datasets and course materials
+- The python analysis drew from the pandas.Grouper documentation website [pandas.Grouper documentation](https://pandas.pydata.org/docs/reference/api/pandas.Grouper.html)
+- I also referenced the SEKO “About” page for the storyboarding part [SEKO About page](https://www.sekologistics.com/en/about/)
